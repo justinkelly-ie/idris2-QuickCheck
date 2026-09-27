@@ -8,8 +8,8 @@ The "interference pattern" observed on the detector screen is purely an arithmet
 module Main
 
 import QuickCheck
-import Math.SpreadPolynumber
-import Math.IntPolynumber
+import Stage0.SpreadPolynumber
+import Stage0.IntPolynumber
 import Math.Fraction
 import Math.FractionalEvaluator
 

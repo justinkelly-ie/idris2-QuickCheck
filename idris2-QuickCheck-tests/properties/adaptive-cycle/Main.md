@@ -31,9 +31,9 @@ import Physics.Elements.Water
 import Physics.Scales.PythagoreanFixedPoint
 import Physics.Scales.ScaleTrajectory
 import Physics.Scales.IceGeometry
-import Math.Multiset
-import Math.IntPolynumber
-import Math.SpreadPolynumber
+import Stage0.Multiset
+import Stage0.IntPolynumber
+import Stage0.SpreadPolynumber
 import Math.Chromogeometry
 import Math.Fraction
 
