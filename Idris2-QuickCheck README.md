@@ -1,4 +1,4 @@
-# idris2-QuickCheck
+# Idris2-QuickCheck
 
 **A zero-dependency property-based testing library for [Idris 2](https://github.com/idris-lang/Idris2).**
 
